@@ -1,0 +1,24 @@
+{
+  "name": "@prinder/bridge-service",
+  "version": "1.0.0",
+  "description": "Bridge service for Prinder - Base Sepolia to GenLayer",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node-dev --respawn src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "ethers": "^6.11.1",
+    "dotenv": "^16.4.5",
+    "axios": "^1.6.7",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3",
+    "@types/node": "^20.11.24",
+    "@types/node-cron": "^3.0.11"
+  }
+}

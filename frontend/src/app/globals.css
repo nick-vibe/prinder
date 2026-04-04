@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0A0A0F;
+  --foreground: #ffffff;
+  --primary: #FF3B5C;
+  --secondary: #7B2FFF;
+  --glass: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl;
+  }
+  
+  .btn-primary {
+    @apply bg-[#FF3B5C] hover:bg-[#FF3B5C]/90 text-white font-bold py-4 px-8 rounded-full transition-all active:scale-95 shadow-[0_0_20px_rgba(255,59,92,0.3)];
+  }
+
+  .btn-secondary {
+    @apply bg-[#7B2FFF] hover:bg-[#7B2FFF]/90 text-white font-bold py-4 px-8 rounded-full transition-all active:scale-95 shadow-[0_0_20px_rgba(123,47,255,0.3)];
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-[#FF3B5C] to-[#7B2FFF];
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #333;
+}
